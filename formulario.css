@@ -1,9 +1,7 @@
-
 body {
     font-family: Arial, sans-serif;
-    background-color: #eeeeee;
+    background-color: #dce8f5;
 }
-
 .contenedor {
     width: 400px;
     margin: 50px auto;
@@ -11,28 +9,28 @@ body {
     background-color: white;
     border-radius: 10px;
 }
-
 h1 {
     text-align: center;
+    color: #243b53;
 }
-
 form {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
-
 input {
     padding: 10px;
     border: 1px solid #cccccc;
     border-radius: 5px;
 }
-
 button {
     padding: 12px;
-    background-color: #2874a6;
+    background-color: #2457a6;
     color: white;
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+button:hover {
+    background-color: #173d78;
 }
